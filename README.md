@@ -1,19 +1,4 @@
-Hi, I'm Curtis-Thomas!
-
-I'm a software developer currently focusing on:
-
-Frontend: Next.js, React, Material UI
-Backend: Node.js, MongoDB
-
-Workflow: Project Management, Product Management
-
----
-
-### Tech Stack + Skills
-* **Code:** Next Js, React Js, Node Js, Material UI
-* **External APIs:** GMail API, Gemini API, Stripe API
-* **Infrastructure:** GitHub, Hetzner Cloud Hosting, Coolify, Mongo DB, PostHog Data Analytics
-* **Soft Skills:** Leadership, Team Work, Communication, Networking, Public Speaking, Time Management, Personal Development
+Hi, I'm Curtis-Thomas, a full-stack web developer.
 
 ---
 ## GitHub Stats
